@@ -18,6 +18,7 @@
 | [solus-helper](https://github.com/fahad4x4/solus-helper) | `sol`: one friendly command for Solus OS (eopkg), Arabic & English | Bash |
 | [global-motion-banner](https://github.com/fahad4x4/global-motion-banner) | Marquee, fade, slider & sticky banners for GetSimple CMS, with page targeting and scheduling | PHP |
 | [Visitor-Counter](https://github.com/fahad4x4/Visitor-Counter) | Visitor statistics plugin for GetSimple CMS CE | PHP |
+| [TripSplit](https://github.com/fahad4x4/TripSplit) | Split group trip expenses fairly, with settlements and PDF reports | PHP |
 | [arabic-to-English-letters](https://github.com/fahad4x4/arabic-to-English-letters) | Rename Arabic file names to Latin letters | Python |
 | [Formatting-poetry-verses](https://github.com/fahad4x4/Formatting-poetry-verses) | Format Arabic poetry verses side by side | JavaScript |
 | [brand-identity-storybook](https://github.com/fahad4x4/brand-identity-storybook) | Interactive brand identity & UI style guide | Storybook |
