@@ -23,6 +23,16 @@
 | [Formatting-poetry-verses](https://github.com/fahad4x4/Formatting-poetry-verses) | Format Arabic poetry verses side by side | JavaScript |
 | [brand-identity-storybook](https://github.com/fahad4x4/brand-identity-storybook) | Interactive brand identity & UI style guide | Storybook |
 
+### 📱 Android apps
+
+| App | What it does | Stack |
+|---|---|---|
+| [wijha](https://github.com/fahad4x4/wijha) · [APK](https://github.com/fahad4x4/wijha/releases/latest/download/wijha-0.1.0-release.apk) | وجهة — a permanent arrow to a saved place with the straight-line distance left. No maps, no internet, no `INTERNET` permission at all; guidance keeps running with the phone locked | Kotlin · Compose |
+| [photojournal](https://github.com/fahad4x4/photojournal) | Offline photo journal: photo, note, mood and place, with calendar, memory map and streak stats | Kotlin · Compose |
+| [oil-tracker-android](https://github.com/fahad4x4/oil-tracker-android) | Engine oil and repair tracker: odometer, cost, next due date, cost per km | Kotlin · Compose |
+| [FunWithArabic_Android](https://github.com/fahad4x4/FunWithArabic_Android) | Arabic quiz game for kids — 165 questions, 14 categories, 3 levels. GPL-3.0 fork | Java |
+| [NutDay](https://github.com/fahad4x4/NutDay) | Three camera moments into one shareable square mini-movie | Kotlin · CameraX |
+
 ### 🛠️ Handy scripts
 
 - [convert-a-mp3-to-mp4](https://github.com/fahad4x4/convert-a-mp3-to-mp4) — MP3 to MP4 with a cover image (FFmpeg)
@@ -33,7 +43,7 @@
 
 ### 🧰 Tools I use
 
-`PHP` · `Python` · `Bash` · `JavaScript` · `GetSimple CMS` · `Linux (Debian, Solus)` · `TrueNAS` · `Nextcloud`
+`PHP` · `Python` · `Bash` · `JavaScript` · `Kotlin` · `Jetpack Compose` · `Room` · `Hilt` · `GetSimple CMS` · `Linux (Debian, Solus)` · `TrueNAS` · `Nextcloud`
 
 ---
 
