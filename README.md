@@ -26,11 +26,11 @@
 - [FunWithArabic_Android](https://github.com/fahad4x4/FunWithArabic_Android) — Arabic quiz game for kids, 165 questions
 
 ### 🛠️ Tools & scripts
-- [solus-helper](https://github.com/fahad4x4/solus-helper) · [APT-DEBIAN-Os-up-Date-System](https://github.com/fahad4x4/APT-DEBIAN-Os-up-Date-System) · [Solus-Os-up-Date-System](https://github.com/fahad4x4/Solus-Os-up-Date-System) — one-command system helpers
+- [solus-helper](https://github.com/fahad4x4/solus-helper) · [Solus-Os-up-Date-System](https://github.com/fahad4x4/Solus-Os-up-Date-System) — one-command system helpers for Solus
 - [arabic-to-English-letters](https://github.com/fahad4x4/arabic-to-English-letters) · [Formatting-poetry-verses](https://github.com/fahad4x4/Formatting-poetry-verses) · [brand-identity-storybook](https://github.com/fahad4x4/brand-identity-storybook) — Arabic-first writing & design tools
 - [TripSplit](https://github.com/fahad4x4/TripSplit) · [convert-a-mp3-to-mp4](https://github.com/fahad4x4/convert-a-mp3-to-mp4) · [resize_videos](https://github.com/fahad4x4/resize_videos) · [resized-photo](https://github.com/fahad4x4/resized-photo) · [measure-internet](https://github.com/fahad4x4/measure-internet) · [check-web-site](https://github.com/fahad4x4/check-web-site)
 
-`PHP` · `Python` · `Bash` · `JavaScript` · `Kotlin + Compose` · `GetSimple CMS` · `Linux (Debian, Solus)`
+`PHP` · `Python` · `Bash` · `JavaScript` · `Kotlin + Compose` · `GetSimple CMS` · `Linux (Solus)`
 
 ---
 
